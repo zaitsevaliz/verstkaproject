@@ -9,11 +9,12 @@
   <meta property="og:type" content="website">
   <title>Портфолио рисунков — Елизавета Зайцева</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/images/me.webp" fetchpriority="high">
   <link rel="stylesheet" href="css/style.min.css">
-  <script src="js/script.js" defer></script>
+  <script src="js/script.min.js" defer></script>
 </head>
 <body>
-  <header class="site-header" > 
+  <header class="site-header">
     <a class="logo" href="#top">Зайцева Елизавета<span> / ART PORTFOLIO</span></a>
     <nav class="main-nav" aria-label="Основная навигация">
       <a href="#about">Обо мне</a>
@@ -32,7 +33,7 @@
         <a class="button button-dark" href="#gallery">Смотреть работы</a>
       </div>
       <div class="hero-image image-frame">
-        <img src="assets/images/me.webp" alt="Фото автора портфолио Елизаветы Зайцевой" fetchpriority="high">
+        <img src="assets/images/me.webp" alt="Фото автора портфолио Елизаветы Зайцевой" width="1200" height="900" fetchpriority="high" decoding="async">
         <span class="image-note">Авторское портфолио · 2026</span>
       </div>
     </section>
@@ -69,7 +70,7 @@
       <div class="gallery-tools">
         <label class="sr-only" for="searchInput">Поиск по работам</label>
         <input id="searchInput" class="field search-field" type="search" placeholder="Найти работу по названию...">
-          <div class="filter-buttons" role="group" aria-label="Фильтр по категориям">
+        <div class="filter-buttons" role="group" aria-label="Фильтр по категориям">
           <button class="filter-button is-active" type="button" data-filter="Все">Все</button>
           <button class="filter-button" type="button" data-filter="Пейзаж">Пейзажи</button>
           <button class="filter-button" type="button" data-filter="Натюрморт">Натюрморты</button>
@@ -78,44 +79,44 @@
         </div>
       </div>
 
-            <div class="art-grid" id="artGrid">
+      <div class="art-grid" id="artGrid">
         <article class="art-card" data-category="Натюрморт" data-title="Цветы в вазе" data-favorite="false">
-          <div class="art-image"><img src="assets/images/3.webp" alt="Рисунок «Цветы в вазе»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/3.webp" alt="Рисунок «Цветы в вазе»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Цветы в вазе</h3><p>Натюрморт · 2026</p></div><span>01</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Цветы в вазе»">Удалить</button>
         </article>
         <article class="art-card" data-category="Пейзаж" data-title="Луч солнца" data-favorite="false">
-          <div class="art-image"><img src="assets/images/1.webp" alt="Рисунок «Луч солнца»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/1.webp" alt="Рисунок «Луч солнца»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Луч солнца</h3><p>Пейзаж · 2026</p></div><span>02</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Луч солнца»">Удалить</button>
         </article>
         <article class="art-card" data-category="Натюрморт" data-title="Розы" data-favorite="true">
-          <div class="art-image"><img src="assets/images/4.webp" alt="Рисунок «Розы»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/4.webp" alt="Рисунок «Розы»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Розы</h3><p>Натюрморт · 2025</p></div><span>03</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Розы»">Удалить</button>
         </article>
         <article class="art-card" data-category="Другое" data-title="Волны" data-favorite="false">
-          <div class="art-image"><img src="assets/images/6.webp" alt="Рисунок «Волны»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/6.webp" alt="Рисунок «Волны»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Волны</h3><p>Другое · 2025</p></div><span>04</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Волны»">Удалить</button>
         </article>
         <article class="art-card" data-category="Пейзаж" data-title="Осенний пейзаж" data-favorite="false">
-          <div class="art-image"><img src="assets/images/5.webp" alt="Рисунок «Осенний пейзаж»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/5.webp" alt="Рисунок «Осенний пейзаж»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Осенний пейзаж</h3><p>Пейзаж · 2025</p></div><span>05</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Осенний пейзаж»">Удалить</button>
         </article>
         <article class="art-card" data-category="Натюрморт" data-title="Пион" data-favorite="false">
-          <div class="art-image"><img src="assets/images/pion.webp" alt="Рисунок «Пион»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/pion.webp" alt="Рисунок «Пион»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Пион</h3><p>Натюрморт · 2025</p></div><span>06</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Пион»">Удалить</button>
         </article>
         <article class="art-card" data-category="Натюрморт" data-title="Розы в вазе" data-favorite="false">
-          <div class="art-image"><img src="assets/images/rosesvase.webp" alt="Рисунок «Розы в вазе»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/rosesvase.webp" alt="Рисунок «Розы в вазе»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Розы в вазе</h3><p>Натюрморт · 2025</p></div><span>07</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Розы в вазе»">Удалить</button>
         </article>
         <article class="art-card" data-category="Другое" data-title="Паруса" data-favorite="true">
-          <div class="art-image"><img src="assets/images/2.webp" alt="Рисунок «Паруса»" loading="lazy"></div>
+          <div class="art-image"><img src="assets/images/2.webp" alt="Рисунок «Паруса»" width="800" height="600" loading="lazy" decoding="async"></div>
           <div class="art-card-info"><div><h3>Паруса</h3><p>Другое · 2026</p></div><span>08</span></div>
           <button class="remove-card" type="button" aria-label="Удалить работу «Паруса»">Удалить</button>
         </article>
