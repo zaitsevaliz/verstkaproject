@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфолио рисунков и творческих работ Елизаветы Зайцевой: галерея, каталог, добавление работ.">
+  <meta property="og:title" content="Портфолио рисунков — Елизавета Зайцева">
+  <meta property="og:description" content="Галерея рисунков, творческие проекты и информация об авторе.">
+  <meta property="og:type" content="website">
+  <title>Портфолио рисунков — Елизавета Зайцева</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.min.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" > 
+    <a class="logo" href="#top">Зайцева Елизавета<span> / ART PORTFOLIO</span></a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="#about">Обо мне</a>
+      <a href="#gallery">Работы</a>
+      <a href="#add-work">Добавить</a>
+      <a href="#catalog">Каталог</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">ТВОРЧЕСКОЕ ПОРТФОЛИО</p>
+        <h1>Искусство<br><em>в деталях.</em></h1>
+        <p class="hero-text">Привет! Меня зовут Лиза. Здесь собраны мои рисунки, эксперименты с материалами и творческие проекты.</p>
+        <a class="button button-dark" href="#gallery">Смотреть работы</a>
+      </div>
+      <div class="hero-image image-frame">
+        <img src="assets/images/me.JPG" alt="Фото автора портфолио Елизаветы Зайцевой" fetchpriority="high">
+        <span class="image-note">Авторское портфолио · 2026</span>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">01 / ЗНАКОМСТВО</p>
+        <h2>Обо мне</h2>
+      </div>
+      <div class="about-content">
+        <p class="about-lead">Я — Лиза Зайцева, человек, которому нравится разбираться в красках и техниках рисования.</p>
+        <div class="about-details">
+          <p>В своих работах я часто использую цветочную тематику, при этом хочу набирать опыт в изображении пейзажей.</p>
+          <ul class="personal-facts">
+            <li><span>Город</span><strong>Москва</strong></li>
+            <li><span>Группа</span><strong>БПИ-24-РП-2</strong></li>
+            <li><span>Номер в списке</span><strong>11</strong></li>
+            <li><span>Увлечения</span><strong>Рисование, фотография</strong></li>
+            <li><span>Любимый материал</span><strong>Масло</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading heading-row">
+        <div>
+          <p class="eyebrow">02 / ИЗБРАННОЕ</p>
+          <h2>Мои работы</h2>
+        </div>
+        <p class="section-note">Небольшая подборка рисунков и творческих экспериментов.</p>
+      </div>
+
+      <div class="gallery-tools">
+        <label class="sr-only" for="searchInput">Поиск по работам</label>
+        <input id="searchInput" class="field search-field" type="search" placeholder="Найти работу по названию...">
+          <div class="filter-buttons" role="group" aria-label="Фильтр по категориям">
+          <button class="filter-button is-active" type="button" data-filter="Все">Все</button>
+          <button class="filter-button" type="button" data-filter="Пейзаж">Пейзажи</button>
+          <button class="filter-button" type="button" data-filter="Натюрморт">Натюрморты</button>
+          <button class="filter-button" type="button" data-filter="Другое">Другое</button>
+          <button class="filter-button" type="button" data-filter="Избранное">Избранное</button>
+        </div>
+      </div>
+
+            <div class="art-grid" id="artGrid">
+        <article class="art-card" data-category="Натюрморт" data-title="Цветы в вазе" data-favorite="false">
+          <div class="art-image"><img src="assets/images/3.webp" alt="Рисунок «Цветы в вазе»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Цветы в вазе</h3><p>Натюрморт · 2026</p></div><span>01</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Цветы в вазе»">Удалить</button>
+        </article>
+        <article class="art-card" data-category="Пейзаж" data-title="Луч солнца" data-favorite="false">
+          <div class="art-image"><img src="assets/images/1.webp" alt="Рисунок «Луч солнца»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Луч солнца</h3><p>Пейзаж · 2026</p></div><span>02</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Луч солнца»">Удалить</button>
+        </article>
+        <article class="art-card" data-category="Натюрморт" data-title="Розы" data-favorite="true">
+          <div class="art-image"><img src="assets/images/4.webp" alt="Рисунок «Розы»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Розы</h3><p>Натюрморт · 2025</p></div><span>03</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Розы»">Удалить</button>
+        </article>
+        <article class="art-card" data-category="Другое" data-title="Волны" data-favorite="false">
+          <div class="art-image"><img src="assets/images/6.webp" alt="Рисунок «Волны»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Волны</h3><p>Другое · 2025</p></div><span>04</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Волны»">Удалить</button>
+        </article>
+        <article class="art-card" data-category="Пейзаж" data-title="Осенний пейзаж" data-favorite="false">
+          <div class="art-image"><img src="assets/images/5.webp" alt="Рисунок «Осенний пейзаж»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Осенний пейзаж</h3><p>Пейзаж · 2025</p></div><span>05</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Осенний пейзаж»">Удалить</button>
+        </article>
+        <article class="art-card" data-category="Натюрморт" data-title="Пион" data-favorite="false">
+          <div class="art-image"><img src="assets/images/pion.webp" alt="Рисунок «Пион»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Пион</h3><p>Натюрморт · 2025</p></div><span>06</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Пион»">Удалить</button>
+        </article>
+        <article class="art-card" data-category="Натюрморт" data-title="Розы в вазе" data-favorite="false">
+          <div class="art-image"><img src="assets/images/rosesvase.webp" alt="Рисунок «Розы в вазе»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Розы в вазе</h3><p>Натюрморт · 2025</p></div><span>07</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Розы в вазе»">Удалить</button>
+        </article>
+        <article class="art-card" data-category="Другое" data-title="Паруса" data-favorite="true">
+          <div class="art-image"><img src="assets/images/2.webp" alt="Рисунок «Паруса»" loading="lazy"></div>
+          <div class="art-card-info"><div><h3>Паруса</h3><p>Другое · 2026</p></div><span>08</span></div>
+          <button class="remove-card" type="button" aria-label="Удалить работу «Паруса»">Удалить</button>
+        </article>
+      </div>
+      <p class="empty-message" id="emptyMessage" hidden>Работы не найдены. Попробуй изменить запрос или фильтр.</p>
+    </section>
+
+    <section class="add-section section-wrap" id="add-work">
+      <div class="section-heading">
+        <p class="eyebrow">03 / ДОПОЛНИТЬ КОЛЛЕКЦИЮ</p>
+        <h2>Добавить работу</h2>
+        <p class="section-note">Добавь карточку в галерею. Изображение для учебной версии подставляется автоматически.</p>
+      </div>
+      <form class="form-card" id="addWorkForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="workTitle">Название работы *</label>
+            <input class="field" id="workTitle" name="title" type="text" placeholder="Например, Утренний свет" required minlength="2">
+          </div>
+          <div class="form-field">
+            <label for="workYear">Год создания *</label>
+            <input class="field" id="workYear" name="year" type="number" min="1900" max="2026" placeholder="2026" required>
+          </div>
+          <div class="form-field">
+            <label for="workCategory">Категория *</label>
+            <select class="field" id="workCategory" name="category" required>
+              <option value="">Выбери категорию</option>
+              <option>Пейзаж</option>
+              <option>Натюрморт</option>
+              <option>Другое</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="workEmail">Email для связи *</label>
+            <input class="field" id="workEmail" name="email" type="email" placeholder="name@example.com" required>
+          </div>
+          <div class="form-field full-width">
+            <label for="workImage">Ссылка на изображение</label>
+            <input class="field" id="workImage" name="image" type="url" placeholder="https://example.com/photo.jpg">
+          </div>
+          <fieldset class="form-field">
+            <legend>Материал</legend>
+            <label class="choice"><input type="radio" name="material" value="Карандаш" checked> Карандаш</label>
+            <label class="choice"><input type="radio" name="material" value="Акварель"> Акварель</label>
+            <label class="choice"><input type="radio" name="material" value="Масло"> Масло</label>
+            <label class="choice"><input type="radio" name="material" value="Цифровой рисунок"> Цифровой рисунок</label>
+          </fieldset>
+          <div class="form-field full-width">
+            <label for="workDescription">Короткое описание</label>
+            <textarea class="field" id="workDescription" name="description" rows="3" placeholder="Расскажи немного об этой работе..."></textarea>
+          </div>
+          <div class="form-field full-width">
+            <label class="choice"><input id="workFavorite" type="checkbox"> Отметить работу как избранную</label>
+          </div>
+        </div>
+        <button class="button button-dark" id="addSubmit" type="submit">Добавить в галерею</button>
+        <p class="form-message" id="addMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="catalog-section section-wrap" id="catalog">
+      <div class="section-heading heading-row">
+        <div><p class="eyebrow">04 / СПИСОК РАБОТ</p><h2>Каталог работ</h2></div>
+        <p class="section-note">Нажми на строку, чтобы выделить её. Можно также отфильтровать таблицу.</p>
+      </div>
+      <label class="sr-only" for="tableFilter">Фильтр таблицы</label>
+      <input class="field table-search" id="tableFilter" type="search" placeholder="Фильтр по названию, категории или материалу...">
+      <div class="table-wrap">
+        <table id="worksTable">
+          <thead>
+            <tr>
+              <th scope="col">№</th>
+              <th scope="col">Название</th>
+              <th scope="col">Категория</th>
+              <th scope="col">Год</th>
+              <th scope="col">Материал</th>
+              <th scope="col">Статус</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Цветы в вазе</td><td>Натюрморт</td><td>2026</td><td>Масло</td><td>В галерее</td></tr>
+            <tr><td>2</td><td>Луч солнца</td><td>Пейзаж</td><td>2026</td><td>Масло</td><td>В галерее</td></tr>
+            <tr><td>3</td><td>Розы</td><td>Натюрморт</td><td>2025</td><td>Масло</td><td>В галерее</td></tr>
+            <tr><td>4</td><td>Волны</td><td rowspan="2">Другое</td><td>2025</td><td>Масло</td><td>В галерее</td></tr>
+            <tr><td>5</td><td>Паруса</td><td>2026</td><td>Масло</td><td>В галерее</td></tr>
+            <tr><td>6</td><td>Осенний пейзаж</td><td>Пейзаж</td><td>2025</td><td>Масло</td><td>В галерее</td></tr>
+            <tr><td>7</td><td>Пион</td><td>Натюрморт</td><td>2025</td><td>Масло</td><td>В галерее</td></tr>
+            <tr><td>8</td><td>Розы в вазе</td><td>Натюрморт</td><td>2025</td><td>Масло</td><td>В галерее</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-hint" id="tableMessage" aria-live="polite">Выделенных строк: 0</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#top">Елизавета Зайцева<span> / ART PORTFOLIO</span></a>
+    <p>Учебный проект · 2026</p>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+</body>
+</html>
